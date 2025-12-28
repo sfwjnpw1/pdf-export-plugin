@@ -1,0 +1,9 @@
+apiVersion: plugin.halo.run/v1alpha1
+kind: ExtensionDefinition
+metadata:
+  name: pdf-export-web-filter
+spec:
+  className: run.halo.plugin.pdfexport.web.PdfExportWebFilter
+  extensionPointName: additional-webfilter
+  displayName: PDF Export HTTP Filter
+  description: Intercepts download requests and streams the generated PDF.

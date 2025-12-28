@@ -1,0 +1,14 @@
+apiVersion: plugin.halo.run/v1alpha1
+kind: Plugin
+metadata:
+  name: plugin-pdf-export
+spec:
+  enabled: true
+  version: 1.0.1
+  requires: ">=2.22.0"
+  displayName: 文章 PDF 导出插件
+  description: 在文章末尾添加一个按钮，支持将文章导出为 PDF 文件。
+  author:
+    name: Manus
+    website: https://manus.im
+  logo: https://api.dicebear.com/7.x/bottts/svg?seed=pdf-export

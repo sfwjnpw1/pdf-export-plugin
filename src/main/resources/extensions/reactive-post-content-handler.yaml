@@ -1,0 +1,9 @@
+apiVersion: plugin.halo.run/v1alpha1
+kind: ExtensionDefinition
+metadata:
+  name: pdf-export-post-content-handler
+spec:
+  className: run.halo.plugin.pdfexport.handler.PostContentHandler
+  extensionPointName: reactive-post-content-handler
+  displayName: PDF Export Button Injector
+  description: Injects a PDF export button at the end of post content.
